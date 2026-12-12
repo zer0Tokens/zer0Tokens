@@ -30,12 +30,6 @@ I build production AI systems — agents that reason, retrieve, and act. My focu
 
 **Cloud:** AWS · Azure
 
-
-### Connect
-
-📫 **[1gnas@pm.me](mailto:1gnas@pm.me)**  
-🔗 **[linkedin.com/in/ignas-vaitukaitis](https://www.linkedin.com/in/ignas-vaitukaitis/)**  
-
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
